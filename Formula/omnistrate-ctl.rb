@@ -1,12 +1,12 @@
 class OmnistrateCtl < Formula
     desc "Omnistrate CTL command line tool"
     homepage "https://omnistrate.com"
-    version "v1.11.30"
+    version "v1.11.41"
     
-    sha_darwin_amd64 = "df05b01892d14e704059feebdb248aec03bf61fbdd3b64e9df6041df3aba715d"
-    sha_darwin_arm64 = "8e6333d5a98b90d16b856743972c99eb3837ccb45b065bcaf081f9299a4a9f16"
-    sha_linux_amd64 = "a8613ac9c04e540efa42ac367b76d010259e8c79ef7a518ae6bae8b4f2315edd"
-    sha_linux_arm64 = "c1945a41cff9535e27b7cd6d4e7db342c03b747fce5adfc54937033147a2c955"
+    sha_darwin_amd64 = "1493ec0ebe79bd94e5f9a4d9e668031de70f553b6dce2dcf90778f7f9ac1997c"
+    sha_darwin_arm64 = "c3290f8d2b46e4ebf9035a7776aaef62a53ef82ac22dfa768d7818dd9c30c3ea"
+    sha_linux_amd64 = "3cbe1dab483f91ad5bbf5c8830b4bd1598f296706dee99cb218221f7ade49d49"
+    sha_linux_arm64 = "715582ac059ee66b9d6b94cb2b30650e3455185de6f48bdef3cfdcb25743a518"
 
     if OS.mac?
       if Hardware::CPU.intel?
